@@ -217,7 +217,7 @@ export default function Header({
                           </span>
                         )}
                       </span>
-                      <span className="ml-2 min-w-0 flex-1 truncate xl:max-w-[8rem] xl:flex-none">
+                      <span className="ml-0.5 min-w-0 flex-1 truncate xl:max-w-[8rem] xl:flex-none">
                         {nomeExibido}
                       </span>
                     </NavLink>
